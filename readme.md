@@ -56,23 +56,37 @@ The homework focuses on practicing:
 
 The layout changes depending on the **screen width**.
 
-### Small Screens (`sm ≥ 576px`)
+### Extra Small Screens (`xs > 0`)
 
 ```
-
-1 | 2
-3 | 4
-  5
-
+1
+2
+3
+4
+5
 ```
 
 Classes used:
 
 ```
+None
+```
 
+---
+
+### Small Screens (`sm ≥ 576px`)
+
+```
+1 | 2
+3 | 4
+  5
+```
+
+Classes used:
+
+```
 col-sm-6
 col-sm-12
-
 ```
 
 ---
@@ -80,19 +94,15 @@ col-sm-12
 ### Medium Screens (`md ≥ 768px`)
 
 ```
-
 1 | 2 | 3
   4 | 5
-
 ```
 
 Classes used:
 
 ```
-
 col-md-4
 col-md-6
-
 ```
 
 ---
@@ -100,17 +110,13 @@ col-md-6
 ### Extra Large Screens (`xl ≥ 1200px`)
 
 ```
-
 1 | 2 | 3 | 4 | 5
-
 ```
 
 Classes used:
 
 ```
-
 col-xl
-
 ```
 
 Each block automatically takes **equal width**.
